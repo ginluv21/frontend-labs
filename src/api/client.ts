@@ -24,7 +24,7 @@ http.interceptors.response.use(response => response, (error: unknown) => {
   }
   if (error.code !== 'ERR_CANCELED') {
     const data = error.response?.data
-    const message = isRecord(data) ? data.error : undefined
+    const message = isRecord(data) ? data.message ?? data.error : undefined
     if (typeof message === 'string' && message.trim()) error.message = message
     else if (error.code === 'ECONNABORTED') error.message = 'Источник не ответил вовремя. Попробуй ещё раз.'
     else if (error.response) error.message = `Источник вернул ошибку ${error.response.status}. Попробуй позже.`

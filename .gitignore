@@ -14,3 +14,4 @@ AGENTS.md
 .data/
 playwright-report/
 test-results/
+/generated_images/

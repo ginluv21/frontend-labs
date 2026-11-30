@@ -21,8 +21,8 @@ export function useAdvice(question: string) {
     queryFn: ({ signal }) => getKanye(signal),
   })
   const results: AdviceResultData[] = [
-    { id: 'owl', title: 'Ответ совы', method: 'Мудрость на высоте одного прыжка.', ...getState(owl) },
-    { id: 'kanye', title: 'Канье на связи', method: 'Высказался. К вопросу не присматривался.', ...getState(kanye) },
+    { id: 'owl', title: 'Ответ совы', method: 'Совет по твоему вопросу', ...getState(owl) },
+    { id: 'kanye', title: 'Канье на связи', method: 'Случайная цитата на английском', ...getState(kanye) },
   ]
 
   function reload(sourceId?: AdviceSource): void {

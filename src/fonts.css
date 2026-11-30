@@ -33,3 +33,17 @@
   font-display: swap;
   src: url(/nunito-4.woff2) format('truetype');
 }
+@font-face {
+  font-family: 'Bureau Display';
+  src: url('/headline-normal.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Bureau Display';
+  src: url('/headline-italic.ttf') format('truetype');
+  font-style: italic;
+  font-weight: 600;
+  font-display: swap;
+}

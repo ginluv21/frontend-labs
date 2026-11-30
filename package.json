@@ -5,12 +5,15 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "dev:lab9": "npm run build:lab9 && vite --mode lab9",
+    "build:lab9": "tsc -p server/nest/tsconfig.json",
+    "test:lab9": "npm run build:lab9 && node --test tests/lab9-api.test.js",
     "build": "npm run typecheck && vite build && node scripts/build-server.mjs",
     "typecheck": "tsc --noEmit",
     "lint": "oxlint",
     "test": "jest",
     "preview": "vite preview",
-    "test:server": "node --test tests/owl.test.js",
+    "test:server": "node --test tests/owl.test.js tests/bureau.test.js tests/fact-lab.test.js",
     "test:e2e": "playwright test",
     "test:e2e:ui": "playwright test --ui",
     "test:all": "npm test && npm run test:server && npm run test:e2e",
@@ -21,9 +24,11 @@
   "dependencies": {
     "@tanstack/react-query": "^5.105.0",
     "axios": "^1.20.0",
+    "gsap": "3.13.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-router-dom": "^7.18.4",
+    "three": "0.173.0",
     "zustand": "^5.0.16"
   },
   "devDependencies": {

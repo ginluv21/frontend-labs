@@ -1,4 +1,6 @@
-export type AdviceSource = 'owl' | 'kanye'
+import type { AdviceSource, SavedAdvice } from '../../contracts/saved-advice'
+
+export type { AdviceSource, NewAdvice, SavedAdvice, SavedAdviceText } from '../../contracts/saved-advice'
 
 export type SourceFilter = AdviceSource | 'all'
 
@@ -6,12 +8,6 @@ export interface Advice {
   id: string
   text: string
 }
-
-export interface SavedAdvice extends Advice {
-  source: AdviceSource
-}
-
-export type NewAdvice = Pick<SavedAdvice, 'source' | 'text'>
 
 export type AdviceTextProps = Omit<SavedAdvice, 'id'>
 

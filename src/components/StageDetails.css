@@ -1,0 +1,22 @@
+.bureau-window-shutter {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  pointer-events: none;
+  transform: translateY(-104%);
+  background: repeating-linear-gradient(to bottom, #263e32 0 15px, #354c40 16px, #15251e 18px, #21382e 20px);
+  border-bottom: 4px solid #937a52;
+  box-shadow: 0 6px 16px #0b100b66;
+}
+.bureau-window-shutter i {
+  position: absolute;
+  left: calc(50% - 18px);
+  bottom: 12px;
+  width: 36px;
+  height: 7px;
+  border: 2px solid #a98c5d;
+  border-radius: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .bureau-window-shutter { display: none; }
+}

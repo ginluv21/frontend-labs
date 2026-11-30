@@ -26,13 +26,12 @@ export function Owl({ loading, ready }: { loading: boolean; ready: boolean }) {
     : ready ? 'Угу! Совет готов. Сова довольна собой.' : 'Сова моргает. Ждёт вопрос и верит в лучшее.'
 
   return (
-    <figure className={`owl-show ${loading ? 'is-loading' : ''}`}>
+    <figure className="owl-show">
       <picture>
-        <source media="(prefers-reduced-motion: reduce)" srcSet="/owl-idle.png" />
+        <source media="(max-width: 799px), (pointer: coarse), (prefers-reduced-motion: reduce)" srcSet="/owl-idle.png" />
         <img className="owl-animation" src={`/owl-${animation}.gif`} alt="Пурпурная сова" width="256" height="292" />
       </picture>
       <figcaption className="owl-caption" role="status">{caption}</figcaption>
-      {loading && <span className="jump-label" aria-hidden="true">ВЖИХ-ВЖИХ...</span>}
     </figure>
   )
 }
